@@ -1,0 +1,16 @@
+characters = {
+	BHU_Jigme_Khesar = {
+		name = "Jigme Khesar" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Jigme_Khesar 
+			}
+		}
+		country_leader = {
+			ideology = absolutism
+			expire = "1950.1.1.1"
+			id = -1
+		}
+	}
+}
+	

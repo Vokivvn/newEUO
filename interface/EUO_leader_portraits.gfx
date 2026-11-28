@@ -890,4 +890,19 @@ spriteTypes = {
 		name = "GFX_portrait_Pierre_Nkurunziza"
 		texturefile = "gfx/leaders/BRD/Portrait_BRD_Pierre_Nkurunziza.png"
 	}
+	
+	spriteType = {
+		name = "GFX_portrait_Gyanendra"
+		texturefile = "gfx/leaders/NEP/Portrait_NEP_Gyanendra.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Gyanendra"
+		texturefile = "gfx/leaders/NEP/Portrait_NEP_Gyanendra.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Jigme_Khesar"
+		texturefile = "gfx/leaders/BHU/Portrait_BHU_Jigme_Khesar.png"
+	}
 }
