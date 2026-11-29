@@ -1,0 +1,15 @@
+state={
+	id=314
+	name="STATE_314"
+	provinces={
+		1197 
+	}
+	
+	history={
+		owner = MEX
+	}
+	
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}

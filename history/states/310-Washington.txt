@@ -1,0 +1,15 @@
+state={
+	id=310
+	name="STATE_310"
+	provinces={
+		2051 2249 2250 
+	}
+	
+	history={
+		owner = ALA
+	}
+	
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}
