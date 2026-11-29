@@ -14,6 +14,7 @@ state={
             arms_factory = 4
 			air_base = 4
         }
+		victory_points = { 3306 20 } #Indianapolis
 	}
 	
 	manpower=2205695
