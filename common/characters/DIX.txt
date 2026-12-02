@@ -131,6 +131,20 @@ characters = {
 			logistics_skill = 2
 		}
 	}
+	DIX_erich_gliebe = {
+		name = "Erich Gliebe" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Erich_Gliebe
+			}
+		}
+		country_leader = {
+			ideology = national_socialism_subtype
+			desc = "POLITICS_WILLIAM_LUTHER_PIERCE_DESC"
+			expire = "2030.1.1.1"
+			id = -1
+		}
+	}
 	DIX_david_duke = {
 		name = "David Duke" 
 		portraits = {

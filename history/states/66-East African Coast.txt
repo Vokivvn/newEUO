@@ -2,11 +2,12 @@ state={
 	id=66
 	name="STATE_66"
 	provinces={
-		717 1845 2014 
+		389 710 717 1845 2014 2179 
 	}
 	
 	history={
 		owner = AKA
+
 	}
 	
 	manpower=0

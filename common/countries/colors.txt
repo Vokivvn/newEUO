@@ -679,6 +679,16 @@ UKR = {
 	color_ui = rgb { 63 63 61 }	
 }
 
+YEK = {
+	color = rgb { 135 126 60 }
+	color_ui = rgb { 135 126 60 }	
+}
+
+NRL = {
+	color = rgb { 211 23 23 }
+	color_ui = rgb { 211 23 23 }	
+}
+
 AZR = {
 	color = rgb { 69  151  49 }
 	color_ui = rgb { 69  151  49 }

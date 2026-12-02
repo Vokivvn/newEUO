@@ -1,0 +1,16 @@
+characters = {
+	YAK_Sardana_Avksentyeva = {
+		name = "Sardana Avksentyeva" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Sardana_Avksentyeva
+			}
+		}
+		country_leader = {
+			ideology = social_liberalism
+			expire = "1950.1.1.1"
+			id = -1
+		}
+	}
+}
+	

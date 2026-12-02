@@ -39,3 +39,7 @@
  SIK_WIN_DEF:0 "the Republic of China"
  ISA_WIN:0 "Islamic Caliphate"
  ISA_WIN_DEF:0 "the Islamic Caliphate"
+ CMR_africa:0 "African Union"
+ CMR_africa_DEF:0 "the African Union"
+ COG_africa:0 "African Union"
+ COG_africa_DEF:0 "the African Union"

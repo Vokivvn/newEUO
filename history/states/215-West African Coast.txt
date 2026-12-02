@@ -2,11 +2,11 @@ state={
 	id=215
 	name="STATE_215"
 	provinces={
-		538 2141 
+		2141 
 	}
 	
 	history={
-		owner = AKA
+		owner = GNA
 	}
 	
 	manpower=0

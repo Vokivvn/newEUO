@@ -12,3 +12,42 @@ country_event = { #Intro
 		name = WSI.1.a
 	}
 }
+
+country_event = { #Intro 
+	id = WSI.100
+	title = WSI.100.t
+	desc = WSI.100.d
+	picture = GFX_report_event_chinese_soldiers_01
+
+	is_triggered_only = yes
+	
+	immediate = { 
+		hidden_effect = { 
+			YEK = {
+				transfer_state = 317
+				add_state_core = 317
+			}
+			BAI = {
+				transfer_state = 318
+				add_state_core = 318
+			}
+			YAK = {
+				transfer_state = 319
+				add_state_core = 319
+			}
+			ALT = {
+				transfer_state = 320
+				add_state_core = 320
+			}
+			NRL = {
+				transfer_state = 321
+				add_state_core = 321
+			}
+		}
+	}
+
+	
+	option = { #Puppetry
+		name = WSI.100.a
+	}
+}

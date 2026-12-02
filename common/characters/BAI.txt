@@ -1,9 +1,9 @@
 characters = {
-	BAI_Sergey_Naryshkin = {
-		name = "Sergey Naryshkin" 
+	BAI_Sergey_Levchenko = {
+		name = "Sergey Levchenko" 
 		portraits = {
 			civilian = {
-				large = GFX_portrait_Sergey_Naryshkin
+				large = GFX_portrait_Sergey_Levchenko
 			}
 		}
 		country_leader = {

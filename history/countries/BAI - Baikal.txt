@@ -11,4 +11,4 @@ set_popularities = {
 	revolutionary_socialism = 100
 }
 
-recruit_character = BAI_Sergey_Naryshkin
+recruit_character = BAI_Sergey_Levchenko

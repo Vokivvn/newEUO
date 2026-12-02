@@ -307,8 +307,8 @@ spriteTypes = {
 	}
 	
 	spriteType = {
-		name = "GFX_portrait_Sergey_Naryshkin"
-		texturefile = "gfx/leaders/BAI/Portrait_BAI_Sergey_Naryshkin.png"
+		name = "GFX_portrait_Sergey_Levchenko"
+		texturefile = "gfx/leaders/BAI/Portrait_BAI_Sergey_Levchenko.png"
 	}
 	
 	spriteType = {
@@ -904,5 +904,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_portrait_Jigme_Khesar"
 		texturefile = "gfx/leaders/BHU/Portrait_BHU_Jigme_Khesar.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Sardana_Avksentyeva"
+		texturefile = "gfx/leaders/YAK/Portrait_YAK_Sardana_Avksentyeva.png"
 	}
 }

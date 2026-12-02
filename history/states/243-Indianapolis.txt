@@ -7,14 +7,6 @@ state={
 	
 	history={
 		owner = NGE
-        add_core_of = NGE
-        buildings = {
-            infrastructure = 4
-            industrial_complex = 9
-            arms_factory = 4
-			air_base = 4
-        }
-		victory_points = { 3306 20 } #Indianapolis
 	}
 	
 	manpower=2205695

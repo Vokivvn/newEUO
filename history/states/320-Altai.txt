@@ -1,0 +1,15 @@
+state={
+	id=320
+	name="STATE_320"
+	provinces={
+		486 
+	}
+	
+	history={
+		owner = WSI
+	}
+	
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}

@@ -1,0 +1,15 @@
+state={
+	id=321
+	name="STATE_321"
+	provinces={
+		23 42 66 71 76 104 148 159 187 255 259 308 319 331 332 352 375 443 512 559 616 618 650 736 743 776 777 787 1509 1543 1650 1739 1775 1788 1815 1904 2095 2212 
+	}
+	
+	history={
+		owner = WSI
+	}
+	
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}
