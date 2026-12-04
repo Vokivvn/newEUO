@@ -2796,7 +2796,6 @@
 2795;140;123;67;land;false;plains;5
 2796;130;214;20;land;false;plains;5
 2797;79;217;63;land;false;plains;5
-2797;104;196;156;land;false;plains;5
 2798;116;117;169;land;false;plains;5
 2799;32;95;223;land;false;plains;5
 2800;175;134;183;land;false;plains;5
@@ -3312,3 +3311,10 @@
 3310;89;83;3;land;true;plains;5
 3311;30;245;145;land;true;plains;5
 3312;56;184;243;land;true;plains;5
+3313;145;247;75;land;false;plains;5
+3314;92;169;94;land;false;plains;5
+3315;197;0;241;land;false;plains;5
+3316;72;7;211;land;false;plains;5
+3317;142;91;224;land;false;plains;5
+3318;222;172;72;land;false;plains;5
+3319;104;196;156;land;false;plains;5

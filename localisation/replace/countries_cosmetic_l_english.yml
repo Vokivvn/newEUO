@@ -43,3 +43,7 @@
  CMR_africa_DEF:0 "the African Union"
  COG_africa:0 "African Union"
  COG_africa_DEF:0 "the African Union"
+ SDI_win:0 "National Union of Dixie"
+ SDI_win_DEF:0 "the National Union of Dixie"
+ SDI_NUA:0 "National Union of America"
+ SDI_NUA_DEF:0 "the National Union of America"

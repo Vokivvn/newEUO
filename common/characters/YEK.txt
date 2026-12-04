@@ -1,0 +1,16 @@
+characters = {
+	YEK_Alexander_Lebed = {
+		name = "Alexander Lebed" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Alexander_Lebed
+			}
+		}
+		country_leader = {
+			ideology = national_liberalism
+			expire = "1950.1.1.1"
+			id = -1
+		}
+	}
+}
+	

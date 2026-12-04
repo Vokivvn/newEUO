@@ -910,4 +910,14 @@ spriteTypes = {
 		name = "GFX_portrait_Sardana_Avksentyeva"
 		texturefile = "gfx/leaders/YAK/Portrait_YAK_Sardana_Avksentyeva.png"
 	}
+	
+	spriteType = {
+		name = "GFX_portrait_Alexander_Lebed"
+		texturefile = "gfx/leaders/YEK/Portrait_YEK_Alexander_Lebed.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Vladimir_Dolgikh"
+		texturefile = "gfx/leaders/NRL/Portrait_NRL_Vladimir_Dolgikh.png"
+	}
 }

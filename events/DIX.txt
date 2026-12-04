@@ -441,6 +441,8 @@ country_event = { #Intro
 		}
 	}
 	
+	fire_only_once = yes
+	
 	option = { #Puppetry
 		name = DIX.100.a
 		hidden_effect = {
@@ -512,6 +514,8 @@ country_event = { #Intro
 	}
 
 	is_triggered_only = yes
+	
+	fire_only_once = yes
 	
 	option = { #Puppetry
 		name = DIX.101.a

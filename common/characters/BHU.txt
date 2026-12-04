@@ -1,6 +1,6 @@
 characters = {
 	BHU_Jigme_Khesar = {
-		name = "Jigme Khesar" 
+		name = "Jigme Khesar Namgyel Wangchuck" 
 		portraits = {
 			civilian = {
 				large = GFX_portrait_Jigme_Khesar 

@@ -1,0 +1,15 @@
+state={
+	id=323
+	name="STATE_323"
+	provinces={
+		3316 
+	}
+	
+	history={
+		owner = GER
+	}
+	
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}

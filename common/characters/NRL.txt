@@ -1,0 +1,16 @@
+characters = {
+	NRL_Vladimir_Dolgikh = {
+		name = "Vladimir Dolgikh" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Vladimir_Dolgikh
+			}
+		}
+		country_leader = {
+			ideology = communism
+			expire = "1950.1.1.1"
+			id = -1
+		}
+	}
+}
+	
