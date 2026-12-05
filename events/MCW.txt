@@ -1,0 +1,32 @@
+﻿add_namespace = MCW
+
+country_event = { #Intro 
+	id = MCW.1
+	title = MCW.1.t
+	desc = MCW.1.d
+	picture = GFX_report_event_chinese_soldiers_01
+
+	is_triggered_only = yes
+	
+	option = { #Puppetry
+		name = MCW.1.a
+	}
+}
+
+country_event = { #Elections 
+	id = MCW.40
+	title = MCW.40.t
+	desc = MCW.40.d
+	picture = GFX_report_event_chinese_soldiers_01
+
+	is_triggered_only = yes
+	
+	option = { #Rosenberg
+		name = MCW.40.a
+		hidden_effect = {
+		MCW = {
+			leave_faction
+			}
+		}
+	}
+}
