@@ -1,0 +1,15 @@
+state={
+	id=335
+	name="STATE_335"
+	provinces={
+		457 459 534 535 760 
+	}
+	
+	history={
+		owner = MCW
+	}
+	
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}

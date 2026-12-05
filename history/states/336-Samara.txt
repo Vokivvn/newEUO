@@ -1,0 +1,15 @@
+state={
+	id=336
+	name="STATE_336"
+	provinces={
+		3324 3325 3326 3327 3328 3329 3330 3331 3332 3333 3334 3335 3336 3337 3338 3339 3340 3341 3343 3421 
+	}
+	
+	history={
+		owner = MCW
+	}
+	
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}

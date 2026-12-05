@@ -589,6 +589,21 @@ BEI = {
 	color_ui = rgb { 160 93 93 }
 }
 
+GDK = {
+	color = rgb { 122 101 63 }
+	color_ui = rgb { 122 101 63 }
+}
+
+IDE = {
+	color = rgb { 62 78 112 }
+	color_ui = rgb { 62 78 112 }
+}
+
+GNU = {
+	color = rgb { 98 101 140 }
+	color_ui = rgb { 98 101 140 }
+}
+
 SHN = {
 	color = rgb { 155 20 81 }
 	color_ui = rgb { 155 20 81 }

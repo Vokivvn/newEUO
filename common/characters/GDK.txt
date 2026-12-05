@@ -1,0 +1,16 @@
+characters = {
+	GDK_Varg_Vikernes = {
+		name = "Varg Vikernes" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Varg_Vikernes
+			}
+		}
+		country_leader = {
+			ideology = rouge_supremacism
+			expire = "1950.1.1.1"
+			id = -1
+		}
+	}
+}
+	

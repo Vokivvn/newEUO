@@ -920,4 +920,9 @@ spriteTypes = {
 		name = "GFX_portrait_Vladimir_Dolgikh"
 		texturefile = "gfx/leaders/NRL/Portrait_NRL_Vladimir_Dolgikh.png"
 	}
+	
+	spriteType = {
+		name = "GFX_portrait_Varg_Vikernes"
+		texturefile = "gfx/leaders/GDK/Portrait_GDK_Varg_Vikernes.png"
+	}
 }

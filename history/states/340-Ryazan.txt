@@ -1,0 +1,15 @@
+state={
+	id=340
+	name="STATE_340"
+	provinces={
+		3422 3423 3424 3425 3427 3428 3429 3473 3474 3475 3478 3481 3482 3483 3484 3485 3486 3487 3488 3489 3491 3495 3499 3505 3507 3511 3513 3517 3522 
+	}
+	
+	history={
+		owner = MCW
+	}
+	
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}
