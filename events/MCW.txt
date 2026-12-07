@@ -21,6 +21,27 @@ country_event = { #Elections
 
 	is_triggered_only = yes
 	
+	immediate = { 
+		hidden_effect = {
+			GDK = {
+				transfer_state = 333
+			}
+			IDE = {
+				transfer_state = 335
+			}
+			GNU = {
+				transfer_state = 334
+				transfer_state = 336
+				transfer_state = 337
+				transfer_state = 338
+				transfer_state = 339
+			}
+			GER = {
+				end_puppet = MCW
+			}
+		}
+	}
+	
 	option = { #Rosenberg
 		name = MCW.40.a
 		hidden_effect = {

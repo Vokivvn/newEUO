@@ -1,0 +1,15 @@
+state={
+	id=358
+	name="STATE_358"
+	provinces={
+		1400 1404 
+	}
+	
+	history={
+		owner = JAP
+	}
+	
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}

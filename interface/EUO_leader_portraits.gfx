@@ -925,4 +925,14 @@ spriteTypes = {
 		name = "GFX_portrait_Varg_Vikernes"
 		texturefile = "gfx/leaders/GDK/Portrait_GDK_Varg_Vikernes.png"
 	}
+	
+	spriteType = {
+		name = "GFX_portrait_Rashid_Nurgaliyev"
+		texturefile = "gfx/leaders/IDE/Portrait_IDE_Rashid_Nurgaliyev.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Sergey_Mironov"
+		texturefile = "gfx/leaders/GNU/Portrait_GNU_Sergey_Mironov.png"
+	}
 }
