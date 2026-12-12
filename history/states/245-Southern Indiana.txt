@@ -7,9 +7,16 @@ state={
 	
 	history={
 		owner = NGE
+        add_core_of = NGE
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 6
+            arms_factory = 5
+			air_base = 4
+        }
 	}
 	
-	manpower=0
+	manpower=1386568
 	buildings_max_level_factor=1
 	local_supplies=0
 }

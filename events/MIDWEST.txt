@@ -47,38 +47,39 @@ country_event = {
 			}
 		}
         MDF = {
-			add_state_core = 395
-			add_state_core = 396
-			add_state_core = 1061
-			add_state_core = 1062
-			add_state_core = 1063
-			add_state_core = 1064
-			add_state_core = 1065
-			add_state_core = 1085
-			add_state_core = 1086
+			add_state_core = 5
+			add_state_core = 243
+			add_state_core = 245
+			add_state_core = 246
+			add_state_core = 267
+			add_state_core = 260
+			add_state_core = 256
+			add_state_core = 244
+			add_state_core = 257
 		}
         WIS = {
-			add_state_core = 1066
-			add_state_core = 394
+			add_state_core = 255
+			add_state_core = 259
 		}
         FLP = {
-			add_state_core = 1067
+			add_state_core = 261
 		}
         ANT = {
-			add_state_core = 393
-			add_state_core = 1068
-			add_state_core = 1087
-			add_state_core = 1088
+			add_state_core = 258
+			add_state_core = 250
+			add_state_core = 239
 		}
         ODF = {
-			add_state_core = 261
-			add_state_core = 1069
-			add_state_core = 1070
+			add_state_core = 238
+			add_state_core = 240
+			add_state_core = 241
+			add_state_core = 242
 		}
         OHC = {
-			add_state_core = 261
-			add_state_core = 1069
-			add_state_core = 1070
+			add_state_core = 238
+			add_state_core = 240
+			add_state_core = 241
+			add_state_core = 242
 		}
 	}
 }

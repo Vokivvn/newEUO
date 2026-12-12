@@ -1,0 +1,120 @@
+division_template = {
+	name = "Rapid Deployment Division"
+
+	regiments = {
+			infantry = {  x = 0 y = 0 }
+			infantry = {  x = 0 y = 1 }
+			infantry = {  x = 0 y = 2 }
+			infantry = {  x = 0 y = 3 }
+			infantry = {  x = 1 y = 0 }
+			infantry = {  x = 1 y = 1 }
+			infantry = {  x = 1 y = 2 }
+			infantry = {  x = 1 y = 3 }
+
+	}
+	support = {
+
+	}
+}
+
+
+units = {
+	division= {
+		name = "Rapid Deployment Division"
+		location = 3293
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 3293
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 3293
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 3293
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 3293
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 3293
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 3293
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 3293
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 852
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 852
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 852
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 3306
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 3306
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 3306
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+}
