@@ -1,0 +1,15 @@
+state={
+	id=317
+	name="STATE_317"
+	provinces={
+		257 3640 3643 3649 3651 3655 3656 3658 3662 3664 3666 
+	}
+	
+	history={
+		owner = WSI
+	}
+	
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}

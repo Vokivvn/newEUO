@@ -1,0 +1,15 @@
+state={
+	id=368
+	name="STATE_368"
+	provinces={
+		3773 3776 3783 3784 3786 3788 3792 3801 3805 3807 3809 3816 3817 3821 3827 3828 3829 
+	}
+	
+	history={
+		owner = TKS
+	}
+	
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}
