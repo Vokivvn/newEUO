@@ -4,6 +4,7 @@ state={
 	provinces={
 		1075 2964 2965 2966 2967 
 	}
+	state_category = megalopolis
 	
 	history={
 		owner = NGE
@@ -13,6 +14,10 @@ state={
             industrial_complex = 11
             arms_factory = 5
         }
+		victory_points = { 2964 30 } #Detroit
+		victory_points = { 2966 15 } #Ann Arbor
+		victory_points = { 1075 5 } #Warren
+		victory_points = { 2965 5 } #Pontiac
 	}
 	
 	manpower=5318744

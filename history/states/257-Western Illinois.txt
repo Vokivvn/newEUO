@@ -1,18 +1,26 @@
 state={
 	id=257
 	name="STATE_257"
+	resources={
+		steel= 16
+	}
 	provinces={
 		884 3081 3082 3083 3084 3085 3086 3087 3088 3089 3090 3091 
 	}
+	state_category = metropolis
 	
 	history={
 		owner = NGE
         add_core_of = NGE
         buildings = {
             infrastructure = 2
-            industrial_complex = 2
+            industrial_complex = 3
             arms_factory = 1
         }
+		victory_points = { 3088 15 } #Peoria
+		victory_points = { 3085 5 } #Quincy
+		victory_points = { 3089 5 } #Galesburg
+		victory_points = { 3083 15 } #Springfield
 	}
 	
 	manpower=1437754

@@ -1,9 +1,13 @@
 state={
 	id=267
 	name="STATE_267"
+	resources={
+		steel= 16
+	}
 	provinces={
 		3092 3093 3094 3095 3096 3097 3098 3099 3100 3101 3102
 	}
+	state_category = metropolis
 	
 	history={
 		owner = NGE
@@ -13,6 +17,9 @@ state={
             industrial_complex = 2
             arms_factory = 1
         }
+		victory_points = { 3093 15 } #Champaign
+		victory_points = { 3099 15 } #Bloomington
+		victory_points = { 3094 5 } #Decatur
 	}
 	
 	manpower=846856

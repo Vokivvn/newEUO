@@ -13,6 +13,8 @@ state={
             industrial_complex = 3
             arms_factory = 2
         }
+		victory_points = { 3017 15 } #Fort Wayne
+		victory_points = { 3011 10 } #Muncie
 	}
 	
 	manpower=1131861

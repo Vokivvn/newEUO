@@ -4,7 +4,7 @@ state={
 	provinces={
 		823 3065 3066 3067 3068 3069 3070 3071 3072 3073 3074 3075 3076 3077 3078 3079 3080 
 	}
-	
+	state_category = metropolis
 	history={
 		owner = NGE
 		add_core_of = NGE
@@ -13,6 +13,9 @@ state={
             industrial_complex = 3
             arms_factory = 3
         }
+		victory_points = { 3067 5 } #Carbondale
+		victory_points = { 3069 5 } #Mount Vernon
+		victory_points = { 3068 20 } #Rosenberg (This city is fictional)
 	}
 	
 	manpower=1170000

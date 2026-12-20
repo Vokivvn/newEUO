@@ -4,6 +4,7 @@ state={
 	provinces={
 		852 3108 3109 
 	}
+	state_category = large_town
 	
 	history={
 		owner = NGE
@@ -12,6 +13,8 @@ state={
             infrastructure = 4
             industrial_complex = 4
         }
+		victory_points = { 852 20 } #Grand Rapids
+		victory_points = { 3108 15 } #Holland
 	}
 	
 	manpower=1005648

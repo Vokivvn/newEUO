@@ -1,9 +1,14 @@
 state={
 	id=5
 	name="STATE_5"
+	resources={
+		steel= 16
+	}
 	provinces={
 		883 3103 3104 3105 3106 3107 3293 
 	}
+
+	state_category = megalopolis
 	
 	history={
 		owner = NGE
@@ -14,6 +19,10 @@ state={
 			arms_factory = 4
         }
 		victory_points = { 3293 35 } #Chicago
+		victory_points = { 3104 15 } #Naperville
+		victory_points = { 3107 15 } #Rockford
+		victory_points = { 883 10 } #Schaumburg
+		victory_points = { 3103 5 } #Frankfort
 	}
 	
 	manpower=9961000
