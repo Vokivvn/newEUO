@@ -4,6 +4,8 @@ state={
 	provinces={
 		1718 1762 1825 1833 1858 1876 1895 2022 2077 2078 2191 2240 2299 2300 
 	}
+
+	state_category = rural
 	
 	history={
 		owner = BAH

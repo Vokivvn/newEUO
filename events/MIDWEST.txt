@@ -151,6 +151,12 @@ country_event = {
 			267 = { set_demilitarized_zone = no }
 			261 = { set_demilitarized_zone = no }
 			255 = { set_demilitarized_zone = no }
+			5 = { set_demilitarized_zone = no }
+			238 = { set_demilitarized_zone = no }
+			240 = { set_demilitarized_zone = no }
+			239 = { set_demilitarized_zone = no }
+			259 = { set_demilitarized_zone = no }
+			243 = { set_demilitarized_zone = no }
 			NGE = {
 				country_event = {
 					id = NGE_SKELETON_MIDWEST.6

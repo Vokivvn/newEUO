@@ -4,6 +4,8 @@ state={
 	provinces={
 		2902 2903 2904 2907 2908 
 	}
+
+	state_category = rural
 	
 	history={
 		owner = DIX

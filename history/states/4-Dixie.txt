@@ -4,6 +4,8 @@ state={
 	provinces={
 		1140 
 	}
+
+	state_category = metropolis
 	
 	history={
 		owner = DIX

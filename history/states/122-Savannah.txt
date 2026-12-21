@@ -4,6 +4,8 @@ state={
 	provinces={
 		2852 2853 2856 2857 
 	}
+
+	state_category = town
 	
 	history={
 		owner = DIX

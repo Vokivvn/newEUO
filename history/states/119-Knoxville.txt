@@ -4,6 +4,8 @@ state={
 	provinces={
 		1038 2804 2807 2811 2812 2818 2836 2837 
 	}
+
+	state_category = large_city
 	
 	history={
 		owner = DIX

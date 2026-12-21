@@ -4,12 +4,18 @@ state={
 	provinces={
 		2196 
 	}
+
+	state_category = small_island
 	
 	history={
 		owner = DIX
+        buildings = {
+            infrastructure = 2
+			air_base = 4
+        }
 	}
 	
-	manpower=0
+	manpower=64237
 	buildings_max_level_factor=1
 	local_supplies=0
 }
