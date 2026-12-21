@@ -4,6 +4,8 @@ state={
 	provinces={
 		3110 3111 3112 3113 3114 3115 3116 3117 3118 3119 3120 3121 3122 3123 3124 3125 3126 3127 3128 3129 
 	}
+
+	state_category = metropolis
 	
 	history={
 		owner = NGE
@@ -13,6 +15,10 @@ state={
             industrial_complex = 3
 			arms_factory = 1
         }
+		victory_points = { 3110 15 } #St Paul
+		victory_points = { 3116 5 } #Duluth
+		victory_points = { 3114 5 } #Brainerd
+		victory_points = { 3122 5 } #Hibbing
 	}
 	
 	manpower=2953347

@@ -117,4 +117,18 @@ units = {
 		start_experience_factor = 0.4
 		start_equipment_factor = 0.8
 	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 3306
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Rapid Deployment Division"
+		location = 3306
+		division_template = "Rapid Deployment Division"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
 }

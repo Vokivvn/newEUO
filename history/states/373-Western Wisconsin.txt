@@ -1,0 +1,26 @@
+state={
+	id=372
+	name="STATE_372"
+	provinces={
+		3144 3145 3146 3147 3148 3152 3157 3158 3159 3161 3163 3164
+	}
+	state_category = large_town
+	
+	history={
+		owner = NGE
+        add_core_of = NGE
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 2
+            arms_factory = 2
+        }
+		victory_points = { 3161 15 } #Eau Claire
+		victory_points = { 3159 15 } #La Crosse
+		victory_points = { 3146 5 } #Wisconsin Dells
+		victory_points = { 3152 5 } #Stevens Point
+	}
+	
+	manpower=2772787
+	buildings_max_level_factor=1
+	local_supplies=0
+}

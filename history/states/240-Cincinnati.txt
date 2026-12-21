@@ -4,7 +4,9 @@ state={
 	provinces={
 		841 2968 2969 2970 2971 2972 2973 2974 
 	}
-	
+
+	state_category = metropolis
+
 	history={
 		owner = NGE
         add_core_of = NGE

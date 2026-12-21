@@ -1,0 +1,23 @@
+state={
+	id=373
+	name="STATE_373"
+	provinces={
+		3169 3170 3171 3172
+	}
+	state_category = large_town
+	
+	history={
+		owner = NGE
+        add_core_of = NGE
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 2
+            arms_factory = 2
+        }
+		victory_points = { 3172 15 } #Lansing
+	}
+	
+	manpower=2962192
+	buildings_max_level_factor=1
+	local_supplies=0
+}
