@@ -1,0 +1,15 @@
+state={
+	id=378
+	name="STATE_378"
+	provinces={
+		531 678 4035 4037 
+	}
+	
+	history={
+		owner = SAF
+	}
+	
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}
