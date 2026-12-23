@@ -1,8 +1,8 @@
 state={
-	id=372
-	name="STATE_372"
+	id=381
+	name="STATE_381"
 	provinces={
-		3144 3145 3146 3147 3148 3152 3157 3158 3159 3161 3163 3164
+		3169 3170 3171 3172
 	}
 	state_category = large_town
 	
@@ -14,13 +14,10 @@ state={
             industrial_complex = 2
             arms_factory = 2
         }
-		victory_points = { 3161 15 } #Eau Claire
-		victory_points = { 3159 15 } #La Crosse
-		victory_points = { 3146 5 } #Wisconsin Dells
-		victory_points = { 3152 5 } #Stevens Point
+		victory_points = { 3172 15 } #Lansing
 	}
 	
-	manpower=2772787
+	manpower=2962192
 	buildings_max_level_factor=1
 	local_supplies=0
 }
