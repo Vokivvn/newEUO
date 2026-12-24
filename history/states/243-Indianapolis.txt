@@ -4,6 +4,8 @@ state={
 	provinces={
 		1103 3007 3306 
 	}
+
+	state_category = megalopolis
 	
 	history={
 		owner = NGE

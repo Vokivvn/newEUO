@@ -4,6 +4,8 @@ state={
 	provinces={
 		3010 3014 3015 3016 3018 3021 3022 3023 3024 3025 3026 
 	}
+
+	state_category = large_town
 	
 	history={
 		owner = NGE
