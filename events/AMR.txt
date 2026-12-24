@@ -99,3 +99,100 @@ country_event = { #Elections
 		}
 	}
 }
+
+country_event = { #Stress The Importance
+	id = AMR.2
+	title = AMR.2.t
+	desc = AMR.2.d
+	picture = GFX_report_event_chinese_soldiers_01
+
+	is_triggered_only = yes
+	
+	option = { 
+		name = AMR.2.a
+	}
+}
+
+country_event = { #Denver Public Relations
+	id = AMR.3
+	title = AMR.3.t
+	desc = AMR.3.d
+	picture = GFX_report_event_chinese_soldiers_01
+
+	is_triggered_only = yes
+	
+	option = { 
+		name = AMR.3.a
+	}
+}
+
+country_event = { #Demanding Support
+	id = AMR.4
+	title = AMR.4.t
+	desc = AMR.4.d
+	picture = GFX_report_event_chinese_soldiers_01
+
+	is_triggered_only = yes
+	
+	option = { #DNV sends volunteers
+		name = AMR.4.a
+		ai_chance = { base = 80 }
+		set_country_flag = DNV_volunteers_approved
+		AMR = {
+            country_event = { #OORAH KILL KILL
+                id = AMR.5
+                days = 3
+			}
+		}
+	}
+	option = { #DNV tells you to go fuck yourself
+		name = AMR.4.b
+		ai_chance = { base = 20 }
+		set_country_flag = DNV_volunteers_refused
+		AMR = {
+            country_event = { #Uh, too bad brokie
+                id = AMR.6
+                days = 3
+			}
+		}
+	}
+}
+
+country_event = { #Denver accepts!
+	id = AMR.5
+	title = AMR.5.t
+	desc = AMR.5.d
+	picture = GFX_report_event_chinese_soldiers_01
+
+	is_triggered_only = yes
+	
+	option = { 
+		name = AMR.5.a
+	}
+}
+
+country_event = { #Fuc
+	id = AMR.6
+	title = AMR.6.t
+	desc = AMR.6.d
+	picture = GFX_report_event_chinese_soldiers_01
+
+	is_triggered_only = yes
+	
+	option = { 
+		name = AMR.6.a
+	}
+}
+
+country_event = { #Sly Talking
+	id = AMR.7
+	title = AMR.7.t
+	desc = AMR.7.d #this event is gonna be about denver sending over CIA to go support amr, yatta yatta
+	picture = GFX_report_event_chinese_soldiers_01
+
+	is_triggered_only = yes
+	
+	option = { 
+		name = AMR.7.a
+	}
+}

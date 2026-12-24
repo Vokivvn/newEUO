@@ -1,0 +1,20 @@
+DNV_volunteers_to_AMR = {
+    allowed = { original_tag = DNV }
+    enable = {
+        has_country_flag = DNV_volunteers_approved
+    AMR = {
+        OR = {
+            has_war_with = DIX
+            has_war_with = SDI
+            has_war_with = CSA
+        }
+    }
+    }
+    abort_when_not_enabled = yes
+
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = "AMR"
+        value = 200
+    }
+}

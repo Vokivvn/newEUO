@@ -1,0 +1,47 @@
+AMR_sly_talking_category = {
+    AMR_sly_talking_guns = {
+        icon = generic_prepare_civil_war
+        cost = 50              # political power
+        days_re_enable = 30    # cooldown, subject to change when I start playtesting this shit
+        fire_only_once = no
+
+        complete_effect = {
+            add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = 1050
+                producer = DNV
+            }
+        }
+        ai_will_do = { factor = 10 }
+    }
+    AMR_sly_talking_motorized = {
+        icon = generic_prepare_civil_war
+        cost = 50              # same as guns since I don't know if 100 motorized is really good at all
+        days_re_enable = 30    # cooldown
+        fire_only_once = no
+
+        complete_effect = {
+            add_equipment_to_stockpile = {
+                type = motorized_equipment
+                amount = 250
+                producer = DNV
+            }
+        }
+        ai_will_do = { factor = 10 }
+    }
+    AMR_sly_talking_artillery = {
+        icon = generic_prepare_civil_war
+        cost = 50              # same as guns since I don't know if 100 motorized is really good at all
+        days_re_enable = 30    # cooldown
+        fire_only_once = no
+
+        complete_effect = {
+            add_equipment_to_stockpile = {
+                type = artillery_equipment
+                amount = 250
+                producer = DNV
+            }
+        }
+        ai_will_do = { factor = 10 }
+    }
+}

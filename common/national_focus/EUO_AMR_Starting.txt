@@ -9,19 +9,20 @@ focus_tree = {
     }
     default = no
     reset_on_civilwar = no
-    continuous_focus_position = { x = 0 y = 0 }
+    continuous_focus_position = { x = 0 y = 23 }
 
     focus = {
         id = AMR_freedom_at_last
         icon = GFX_goal_unknown
         x = 29
         y = 0
-        cost = 4
+        cost = 3
         ai_will_do = {
             factor = 1
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_freedom_at_last completed"
+            add_war_support = 0.1
         }
     }
 
@@ -30,12 +31,27 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 29
         y = 2
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_freedom_at_last }
         ai_will_do = {
             factor = 1
         }
         completion_reward = {
+        random_owned_controlled_state = {
+            limit = {
+                free_building_slots = {
+                    building = arms_factory
+                    size > 0
+                    include_locked = yes
+                }
+            }
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = arms_factory
+                level = 1
+                instant_build = yes
+            }
+        }
             log = "[GetDateText]: [Root.GetName]: Focus AMR_the_essentials_of_war completed"
         }
     }
@@ -45,7 +61,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 55
         y = 2
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_freedom_at_last }
         ai_will_do = {
             factor = 1
@@ -60,7 +76,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 6
         y = 4
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_freedom_at_last }
         ai_will_do = {
             factor = 1
@@ -75,7 +91,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 27
         y = 4
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_the_essentials_of_war }
         ai_will_do = {
             factor = 1
@@ -110,7 +126,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 31
         y = 4
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_the_essentials_of_war }
         ai_will_do = {
             factor = 1
@@ -125,7 +141,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 51
         y = 4
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_vestiges_of_the_minutemen }
         ai_will_do = {
             factor = 1
@@ -140,7 +156,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 59
         y = 4
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_vestiges_of_the_minutemen }
         ai_will_do = {
             factor = 1
@@ -151,11 +167,11 @@ focus_tree = {
     }
 
     focus = {
-        id = AMR_sly_talking
+        id = AMR_sly_talking #this focus is gonna open up a decision category 
         icon = GFX_goal_unknown
         x = 4
         y = 6
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_favors_from_denver }
         mutually_exclusive = { focus = AMR_stress_the_importance_of_the_war }
         ai_will_do = {
@@ -163,6 +179,11 @@ focus_tree = {
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_sly_talking completed"
+            add_political_power = 120
+            country_event = {
+                id = AMR.7
+                days = 3
+            }
         }
     }
 
@@ -171,7 +192,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 8
         y = 6
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_favors_from_denver }
         mutually_exclusive = { focus = AMR_sly_talking }
         ai_will_do = {
@@ -179,6 +200,10 @@ focus_tree = {
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_stress_the_importance_of_the_war completed"
+            add_command_power = 25
+            country_event = {
+                id = AMR.2
+            }
         }
     }
 
@@ -187,7 +212,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 23
         y = 6
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_guns_trucks_and_everything_else }
         ai_will_do = {
             factor = 1
@@ -195,7 +220,7 @@ focus_tree = {
         completion_reward = {
             add_equipment_to_stockpile = {
                 type = infantry_equipment
-                amount = 3760
+                amount = 1760
                 producer = DIX
             }
             add_equipment_to_stockpile = {
@@ -212,19 +237,16 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 29
         y = 6
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_industrial_trial_by_fire }
         prerequisite = { focus = AMR_guns_trucks_and_everything_else }
         ai_will_do = {
             factor = 1
         }
         completion_reward = {
-            add_manpower = 5000
+            add_manpower = 15000
 		random_owned_controlled_state = {
-			add_resource = {
-				resource = rubber
-				amount = 24
-			}
+            add_resource = { type = rubber amount = 24 }
         }
             log = "[GetDateText]: [Root.GetName]: Focus AMR_opening_up_reserves completed"
         }
@@ -235,7 +257,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 35
         y = 6
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_industrial_trial_by_fire }
         ai_will_do = {
             factor = 1
@@ -257,7 +279,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 49
         y = 6
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_an_orchestra_of_sabotage }
         ai_will_do = {
             factor = 1
@@ -272,7 +294,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 53
         y = 6
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_an_orchestra_of_sabotage }
         ai_will_do = {
             factor = 1
@@ -287,7 +309,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 57
         y = 6
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_don_t_fear_the_reaper }
         ai_will_do = {
             factor = 1
@@ -302,7 +324,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 61
         y = 6
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_don_t_fear_the_reaper }
         ai_will_do = {
             factor = 1
@@ -317,7 +339,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 2
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_sly_talking }
         ai_will_do = {
             factor = 1
@@ -332,13 +354,19 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 10
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_stress_the_importance_of_the_war }
         ai_will_do = {
             factor = 1
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_a_public_relations_war completed"
+            DNV = {
+                country_event = {
+                    id = AMR.3 #this is kind of a filler event
+                    days = 3
+                }
+            }
         }
     }
 
@@ -347,13 +375,15 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 17
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_saturday_night_specials }
         ai_will_do = {
             factor = 1
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_rationing_fuel completed"
+            add_fuel = 3000
+            add_ideas = AMR_fuel_rationing
         }
     }
 
@@ -362,13 +392,19 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 21
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_saturday_night_specials }
         ai_will_do = {
             factor = 1
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_motor_pooling completed"
+            add_tech_bonus = { name = AMR_motor_bonus bonus = 0.75 uses = 1 category = motorized_equipment }
+            add_equipment_to_stockpile = {
+                type = motorized_equipment
+                amount = 500
+                producer = AMR
+            }
         }
     }
 
@@ -377,7 +413,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 25
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_opening_up_reserves }
         prerequisite = { focus = AMR_saturday_night_specials }
         ai_will_do = {
@@ -385,6 +421,12 @@ focus_tree = {
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_reviving_remington completed"
+            add_tech_bonus = { 
+                name = AMR_remington_bonus 
+                bonus = 1.0 
+                uses = 2 
+                category = infantry_weapons 
+            }
         }
     }
 
@@ -393,7 +435,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 29
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_opening_up_reserves }
         prerequisite = { focus = AMR_the_first_sounds_of_industry }
         prerequisite = { focus = AMR_saturday_night_specials }
@@ -410,7 +452,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 33
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_the_first_sounds_of_industry }
         prerequisite = { focus = AMR_opening_up_reserves }
         ai_will_do = {
@@ -426,7 +468,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 37
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_the_first_sounds_of_industry }
         ai_will_do = {
             factor = 1
@@ -441,13 +483,23 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 41
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_the_first_sounds_of_industry }
         ai_will_do = {
             factor = 1
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_mountainside_basing completed"
+            add_ideas = AMR_Mountainside_Basing
+            every_owned_state = {
+	        limit = { any_neighbor_state = { is_controlled_by = DIX } }
+	        add_building_construction = {
+		            type = bunker
+		            level = 2
+		            instant_build = yes
+		            province = { all_provinces = yes limit_to_border = yes }
+	            }
+            }
         }
     }
 
@@ -456,7 +508,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 47
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_acute_supply_interruption }
         ai_will_do = {
             factor = 1
@@ -471,7 +523,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 51
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_acute_supply_interruption }
         prerequisite = { focus = AMR_keeping_spirits_high }
         ai_will_do = {
@@ -487,7 +539,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 55
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_keeping_spirits_high }
         prerequisite = { focus = AMR_building_a_command_line }
         ai_will_do = {
@@ -503,7 +555,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 59
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_building_a_command_line }
         prerequisite = { focus = AMR_a_legacy_of_markmanship }
         ai_will_do = {
@@ -519,13 +571,15 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 63
         y = 8
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_a_legacy_of_markmanship }
         ai_will_do = {
             factor = 1
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_what_went_wrong completed"
+            army_experience = 50
+            add_command_power = 25
         }
     }
 
@@ -534,7 +588,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 0
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_help_from_a_suited_hand }
         ai_will_do = {
             factor = 1
@@ -549,13 +603,16 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 4
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_help_from_a_suited_hand }
         ai_will_do = {
             factor = 1
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_intelligence_hand_overs completed"
+            DIX = {
+
+            }
         }
     }
 
@@ -564,7 +621,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 8
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_a_public_relations_war }
         ai_will_do = {
             factor = 1
@@ -579,7 +636,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 12
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_a_public_relations_war }
         ai_will_do = {
             factor = 1
@@ -594,7 +651,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 19
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_motor_pooling }
         prerequisite = { focus = AMR_rationing_fuel }
         ai_will_do = {
@@ -610,7 +667,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 23
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_reviving_remington }
         prerequisite = { focus = AMR_motor_pooling }
         ai_will_do = {
@@ -626,7 +683,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 27
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_reviving_remington }
         prerequisite = { focus = AMR_organizing_a_war_machine }
         ai_will_do = {
@@ -642,7 +699,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 31
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_operating_the_roads_of_war }
         prerequisite = { focus = AMR_organizing_a_war_machine }
         ai_will_do = {
@@ -658,7 +715,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 35
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_operating_the_roads_of_war }
         prerequisite = { focus = AMR_jumpstart_louisville }
         ai_will_do = {
@@ -666,6 +723,9 @@ focus_tree = {
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_the_resources_of_applachia completed"
+            random_owned_controlled_state = {
+	            add_resource = { type = steel amount = 24 }
+            }
         }
     }
 
@@ -674,7 +734,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 39
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_mountainside_basing }
         prerequisite = { focus = AMR_jumpstart_louisville }
         ai_will_do = {
@@ -690,7 +750,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 49
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_escalating_the_underground_war }
         prerequisite = { focus = AMR_exhausting_the_traitors }
         mutually_exclusive = { focus = AMR_an_uprising_in_delaware }
@@ -699,6 +759,7 @@ focus_tree = {
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_an_uprising_in_tidewater completed"
+            load_oob = "AMR_Tidewater_Uprising"
         }
     }
 
@@ -707,7 +768,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 53
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_aggressive_recruitment }
         prerequisite = { focus = AMR_escalating_the_underground_war }
         mutually_exclusive = { focus = AMR_an_uprising_in_tidewater }
@@ -716,6 +777,7 @@ focus_tree = {
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_an_uprising_in_delaware completed"
+            load_oob = "AMR_Delaware_Uprising"
         }
     }
 
@@ -724,7 +786,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 57
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_aggressive_recruitment }
         prerequisite = { focus = AMR_alcohol_for_the_wound_and_mouth }
         mutually_exclusive = { focus = AMR_hardcore_lethal_warfare }
@@ -741,7 +803,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 61
         y = 10
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_alcohol_for_the_wound_and_mouth }
         prerequisite = { focus = AMR_what_went_wrong }
         mutually_exclusive = { focus = AMR_a_well_fed_and_staffed_army }
@@ -758,7 +820,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 2
         y = 12
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_intelligence_hand_overs }
         prerequisite = { focus = AMR_plausible_deniability }
         ai_will_do = {
@@ -774,7 +836,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 10
         y = 12
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_volunteer_brigades }
         prerequisite = { focus = AMR_foreign_patriots_organization }
         ai_will_do = {
@@ -782,6 +844,12 @@ focus_tree = {
         }
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus AMR_demanding_support completed"
+            DNV = {
+                country_event = {
+                    id = AMR.4
+                    days = 3
+                }
+            }
         }
     }
 
@@ -790,7 +858,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 23
         y = 12
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_arm_to_the_teeth }
         prerequisite = { focus = AMR_workarounds_and_cut_corners }
         prerequisite = { focus = AMR_armored_vehicle_improvisation }
@@ -807,7 +875,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 35
         y = 12
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_an_industrial_trial_by_fire }
         prerequisite = { focus = AMR_the_resources_of_applachia }
         prerequisite = { focus = AMR_mastering_perilous_construction }
@@ -824,7 +892,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 51
         y = 12
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_an_uprising_in_delaware focus = AMR_an_uprising_in_tidewater }
         ai_will_do = {
             factor = 1
@@ -839,7 +907,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 59
         y = 12
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_a_well_fed_and_staffed_army focus = AMR_hardcore_lethal_warfare }
         ai_will_do = {
             factor = 1
@@ -854,7 +922,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 29
         y = 19
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_join_or_die }
         prerequisite = { focus = AMR_going_all_out }
         prerequisite = { focus = AMR_use_it_until_it_breaks }
@@ -873,7 +941,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 27
         y = 21
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_down_for_the_count_once_again }
         ai_will_do = {
             factor = 1
@@ -888,7 +956,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 31
         y = 21
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_down_for_the_count_once_again }
         ai_will_do = {
             factor = 1
@@ -903,7 +971,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 25
         y = 23
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_temptations_of_martin_luther_king }
         ai_will_do = {
             factor = 1
@@ -918,7 +986,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 29
         y = 23
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_temptations_of_martin_luther_king }
         prerequisite = { focus = AMR_the_forlorn_sons_of_john_brown }
         ai_will_do = {
@@ -934,7 +1002,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 33
         y = 23
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_the_forlorn_sons_of_john_brown }
         ai_will_do = {
             factor = 1
@@ -949,7 +1017,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 23
         y = 25
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_towards_salvation }
         ai_will_do = {
             factor = 1
@@ -964,7 +1032,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 27
         y = 25
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_shattering_the_leageu }
         prerequisite = { focus = AMR_towards_salvation }
         ai_will_do = {
@@ -980,7 +1048,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 31
         y = 25
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_shattering_the_leageu }
         prerequisite = { focus = AMR_an_extended_arm }
         ai_will_do = {
@@ -996,7 +1064,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 35
         y = 25
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_an_extended_arm }
         ai_will_do = {
             factor = 1
@@ -1011,7 +1079,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 23
         y = 27
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_emancipation }
         ai_will_do = {
             factor = 1
@@ -1026,7 +1094,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 29
         y = 27
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_a_savage_fight }
         prerequisite = { focus = AMR_do_what_we_must }
         ai_will_do = {
@@ -1042,7 +1110,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 35
         y = 27
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_brothers_in_arms }
         ai_will_do = {
             factor = 1
@@ -1057,7 +1125,7 @@ focus_tree = {
         icon = GFX_goal_unknown
         x = 29
         y = 29
-        cost = 4
+        cost = 3
         prerequisite = { focus = AMR_mete_and_dole }
         prerequisite = { focus = AMR_a_promise_of_freedom }
         prerequisite = { focus = AMR_onto_the_next_battle }

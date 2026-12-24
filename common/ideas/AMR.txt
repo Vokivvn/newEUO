@@ -1,6 +1,6 @@
 ideas = {
 	country = {
-		starting_up_industry = {
+		AMR_starting_up_industry = {
 			picture = goldmine_of_the_reich
 			
 			allowed = {
@@ -21,7 +21,7 @@ ideas = {
 				can_create_factions = yes
 			}
 		}
-		Mountainside_Basing = {
+		AMR_Mountainside_Basing = {
 			picture = goldmine_of_the_reich
 			
 			allowed = {
@@ -40,6 +40,12 @@ ideas = {
 			}
 			rule = {
 				can_create_factions = yes
+			}
+		}
+		AMR_fuel_rationing = {
+			modifier = { 
+				army_fuel_consumption_factor = -0.15 
+				army_speed_factor = -0.03 
 			}
 		}
 	}

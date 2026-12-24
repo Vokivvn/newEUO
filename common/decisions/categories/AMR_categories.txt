@@ -1,0 +1,11 @@
+AMR_sly_talking_category = {
+    allowed = { original_tag = AMR }
+    visible = {
+        has_completed_focus = AMR_sly_talking
+        OR = {
+            country_exists = DIX
+            country_exists = SDI
+            country_exists = CSA
+        }
+    }
+}
