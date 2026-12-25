@@ -2,7 +2,7 @@ state={
 	id=65
 	name="STATE_65"
 	provinces={
-		488 
+		488 4057 4059 4063 4065 4070 4071 
 	}
 	
 	history={

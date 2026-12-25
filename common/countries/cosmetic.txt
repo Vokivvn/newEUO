@@ -38,3 +38,7 @@ SIK_WIN = {
     color = rgb { 74 80 145 }
     color_ui = rgb { 74 80 145 }
 }
+MDF_USA = {
+    color = rgb { 102 121 150 }
+    color_ui = rgb { 102 121 150 }
+}

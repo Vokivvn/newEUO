@@ -47,3 +47,5 @@
  SDI_win_DEF:0 "the National Union of Dixie"
  SDI_NUA:0 "National Union of America"
  SDI_NUA_DEF:0 "the National Union of America"
+ MDF_USA:0 "United States of America"
+ MDF_USA_DEF:0 "the United States of America"
